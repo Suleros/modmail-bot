@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: modmail-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: MODMAIL_CHANNEL_ID
+        value: "1583239710526935060"
+      - key: GUILD_ID
+        value: "1562010651633651742"
+      - key: NODE_VERSION
+        value: "20"
